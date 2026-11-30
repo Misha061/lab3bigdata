@@ -1,0 +1,6 @@
+{
+  "name": "Транспортна аналітика DWH — Варіант 8",
+  "description": "Лабораторна робота №3 (Варіант 8): ETL-пайплайн на Apache Spark і PostgreSQL для аналітики громадського транспорту міста.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

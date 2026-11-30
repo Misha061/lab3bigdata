@@ -1,0 +1,9 @@
+vehicle_id,fleet_number,route_id,transport_type,capacity,cost_per_km,manufacture_year
+201,MT-104,1,metro,950,64.0,2018
+202,MT-209,2,METRO ,920,62.5,2019
+203,TR-308,3, tram,240,22.8,2021
+204,TB-1812,4,Trolleybus,110,19.2,2020
+205,BS-2405,5,bus,85,28.5,2022
+206,BS-1149,6,Bus ,105,31.0,2023
+207,TB-3803,7,trolleybus,100,18.9,2019
+208,TR-1411,8,TRAM,190,22.1,2020

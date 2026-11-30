@@ -1,0 +1,29 @@
+# Конфігурація ETL-пайплайна Варіанту 8 (Транспортна аналітика міста)
+database:
+  host: "localhost"
+  port: 5432
+  dbname: "city_transport_dwh"
+  user: "transport_etl"
+  password: "etl_password"
+  jdbc_driver_path: "/opt/spark/jars/postgresql-42.7.3.jar"
+  jdbc_driver_class: "org.postgresql.Driver"
+
+spark:
+  app_name_ods: "var8_transport_etl_ods"
+  app_name_dwh: "var8_transport_etl_dwh"
+  master: "local[*]"
+  shuffle_partitions: 8
+
+paths:
+  raw_data_dir: "./data/raw"
+  parquet_archive_dir: "./data/archive/parquet"
+
+batch:
+  default_date: "2026-11-29"
+  mode: "incremental"
+  # Фінансові параметри собівартості (якщо відсутні у транспортному засобі)
+  default_cost_per_km:
+    Bus: 28.50
+    Trolleybus: 19.20
+    Tram: 22.80
+    Metro: 64.00

@@ -1,0 +1,66 @@
+[
+  {
+    "stop_id": 101,
+    "stop_name": "Залізничний вокзал Центральний",
+    "district": "Солом'янський",
+    "latitude": 50.4408,
+    "longitude": 30.4894,
+    "has_shelter": true
+  },
+  {
+    "stop_id": 102,
+    "stop_name": "Майдан Незалежності",
+    "district": "Шевченківський",
+    "latitude": 50.4501,
+    "longitude": 30.5234,
+    "has_shelter": true
+  },
+  {
+    "stop_id": 103,
+    "stop_name": "Контрактова площа",
+    "district": "Подільський",
+    "latitude": 50.4648,
+    "longitude": 30.5174,
+    "has_shelter": true
+  },
+  {
+    "stop_id": 104,
+    "stop_name": "Ст. м. Либідська",
+    "district": "Голосіївський",
+    "latitude": 50.4132,
+    "longitude": 30.5245,
+    "has_shelter": true
+  },
+  {
+    "stop_id": 105,
+    "stop_name": "вул. Милославська",
+    "district": "Деснянський",
+    "latitude": 50.5295,
+    "longitude": 30.6142,
+    "has_shelter": false
+  },
+  {
+    "stop_id": 106,
+    "stop_name": "просп. Відрадний",
+    "district": "Солом'янський",
+    "latitude": 50.431,
+    "longitude": 30.422,
+    "has_shelter": false
+  },
+  {
+    "stop_id": 107,
+    "stop_name": "Ст. м. Святошин",
+    "district": "Святошинський",
+    "latitude": 50.4576,
+    "longitude": 30.3886,
+    "has_shelter": true
+  },
+  {
+    "stop_id": 108,
+    "stop_name": "Ст. м. Лісова",
+    "district": "Деснянський",
+    "latitude": 50.4644,
+    "longitude": 30.6448,
+    "has_shelter": true
+  }
+]
